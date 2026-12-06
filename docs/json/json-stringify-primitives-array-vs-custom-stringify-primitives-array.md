@@ -4,14 +4,14 @@
 
 ### Best Performance: **JSON stringify**
 
-#### **JSON stringify** is **_`1.84x`_** faster than **Custom stringify for array of primitives**
+#### **JSON stringify** is **_`1.92x`_** faster than **Custom stringify for array of primitives**
 
 ```typescript
-JSON stringify: 25623.651 ops/s (100 runs over 100 unique samples each)
+JSON stringify: 40992.023 ops/s (100 runs over 100 unique samples each)
 ```
 
 ```typescript
-Custom stringify for array of primitives: 13946.569 ops/s (100 runs over 100 unique samples each)
+Custom stringify for array of primitives: 21372.907 ops/s (100 runs over 100 unique samples each)
 ```
 
 ## Code
@@ -56,4 +56,4 @@ function stringifyPrimitives(value: unknown): string {
 
 {% embed url="https://stackblitz.com/github/IP-Benchmarks/JavascriptBenchmarks/tree/main?file=libs/benchmarks/src/lib/json/json-stringify-primitives-array-vs-custom-stringify-primitives-array/json-stringify-primitives-array-vs-custom-stringify-primitives-array.ts" %}
 
-#### `Last updated on: 12/5/2026 5:56:29`
+#### `Last updated on: 12/6/2026 5:44:28`
